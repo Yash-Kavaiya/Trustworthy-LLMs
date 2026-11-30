@@ -6,7 +6,7 @@
 **Official site**: [lcs2.in/llm2601](https://lcs2.in/llm2601)  
 **First batch**: NPTEL, starting January 2027  
 
----
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/da46d9fd-e767-458b-bff3-07d4496dece2" />
 
 ### 1. Course Overview
 
