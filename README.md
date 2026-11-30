@@ -25,23 +25,9 @@ The course is designed for students who care about **responsible use** of LLMs. 
 - Soris
 - Industry: Gorov, Din, Jatin (IBM)
 
----
-
 ### 2. Tentative Course Content (8 Modules)
 
-```mermaid
-flowchart TD
-    A[Foundations of LLMs<br/>Light treatment] --> B[Privacy]
-    B --> C[Security]
-    C --> D[Bias and Fairness]
-    D --> E[Watermarking]
-    E --> F[Hallucination and Factuality]
-    F --> G[Uncertainty]
-    G --> H[Interpretability<br/>Favorite module]
-    
-    style A fill:#8B0000,color:#fff
-    style H fill:#8B0000,color:#fff
-```
+<img width="1211" height="1299" alt="image" src="https://github.com/user-attachments/assets/8826ab11-66fe-4a19-8d50-05b7fd0fb06c" />
 
 #### Module-wise Breakdown
 
